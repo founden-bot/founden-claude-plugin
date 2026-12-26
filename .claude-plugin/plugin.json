@@ -1,7 +1,7 @@
 {
   "name": "founden",
   "displayName": "Founden",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Sketch a running company in your AI assistant via Founden's keyless MCP server, audit prototypes from Lovable/Bolt/Replit/v0/Anything/Rocket.new for production gaps, and query daily-verified facts across 41 AI builders.",
   "author": {
     "name": "Founden (O-mega Enterprise, Inc.)",
@@ -19,7 +19,8 @@
     "vibe-coding",
     "claude-code",
     "prototype-to-production",
-    "saas"
+    "saas",
+    "spreadsheet-to-app"
   ],
   "documentationUrl": "https://founden.ai/mcp",
   "supportUrl": "https://founden.ai/contact",

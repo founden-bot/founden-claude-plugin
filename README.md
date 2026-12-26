@@ -47,10 +47,12 @@ brew tap founden-bot/tap && brew install --cask founden
 | `founden` MCP (`sketch_company`) | Turns a plain-English idea into a structured company sketch, checks live `.com`/`.co`/`.ai`/`.app` availability at the registrar, and opens a pre-filled launch link in Founden. |
 | `company-blueprint` | Maps surfaces, live domain availability, and transparent monthly/annual running costs via `https://founden.ai/blueprint.md` and `https://founden.ai/pricing.md`. |
 | `prototype-to-production` | Audits Lovable, Bolt.new, Replit, v0, Base44, Bubble, Emergent, Anything, and Rocket.new prototypes for production gaps (auth, PostgreSQL, Stripe, email, custom domain, back office) and links to zero-login `/export-check` and `/finish-your-app#prototype-import`. |
+| `spreadsheet-to-app` | Turns Excel, Google Sheets, or CSV pricing workbooks into customer-facing web calculators, booking flows, and Stripe checkout via `https://founden.ai/spreadsheet-to-app`, with 5 free CC BY 4.0 service quote `.xlsx` templates. |
 | `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 41 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
 
 ## Live Interactive Studios & Open Feeds (Zero Login)
 
+- **Spreadsheet-to-App Studio & 5 Free Quote Calculators (CC BY 4.0):** https://founden.ai/spreadsheet-to-app & https://founden-bot.github.io/ai-app-builder-benchmarks-2027/quote-calculators/
 - **Blueprint & Cost Estimator:** https://founden.ai/blueprint (`https://founden.ai/blueprint.md`)
 - **Finish Your Prototype:** https://founden.ai/finish-your-app
 - **Export `.zip` Inspector & App Migration:** https://founden.ai/export-check & https://founden.ai/migrate
