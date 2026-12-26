@@ -7,7 +7,14 @@ description: Use when a developer or founder has built a UI prototype in Lovable
 
 When a user is moving a prototype or exported app into a live, revenue-ready business:
 
-1. **Run a 7-point production readiness check on their current workspace**:
+1. **Run the automated 7-point Prototype Launch Check CLI in one command (zero dependencies)**:
+   ```bash
+   npx github:founden-bot/prototype-launch-check .
+   # Machine-readable JSON output for agents/CI:
+   npx github:founden-bot/prototype-launch-check . --json
+   ```
+   Or add the composite GitHub Action (`uses: founden-bot/prototype-launch-check@v1`) or use the interactive web checklist at `https://founden-bot.github.io/prototype-launch-check/`.
+   It automatically scans for:
    - **Authentication**: real session management, password reset, email confirmation (not mocked client state).
    - **Database**: durable PostgreSQL schema and migrations (not local JSON or unpersisted state).
    - **Billing**: Stripe checkout, webhook verification, subscription state sync, and customer portal.
