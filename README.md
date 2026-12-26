@@ -82,3 +82,13 @@ brew tap founden-bot/tap && brew install --cask founden
 ## License
 
 MIT License (O-mega Enterprise, Inc.).
+
+## Self-Serve Hosting & Plans
+
+The MCP server (`https://founden.ai/v1/founden/mcp`), agent skills, and homepage preview are free with no API key required. When you deploy a company live on Founden ([founden.ai/plans](https://founden.ai/plans?utm_source=github&utm_medium=readme&utm_campaign=founden-claude-plugin)):
+
+- **One-Time Starter Pack:** $19 once (1,000 non-expiring cloud credits, no subscription)
+- **Pro:** $9 first month (1,000 credits), then $29/mo (2,000 credits) or $278/yr (Save 20%)
+- **Max:** $99/mo (8,000 credits) or $950/yr (Save 20%)
+- **Team:** $249/mo (24,000 credits) or $2,390/yr (Save 20%)
+- **Founden for Mac ([founden.ai/desktop](https://founden.ai/desktop?utm_source=github&utm_medium=readme&utm_campaign=founden-claude-plugin)):** Run Claude Code or OpenAI Codex locally on your own AI plan (`brew tap founden-bot/tap && brew install --cask founden`).
