@@ -1,2 +1,77 @@
-# founden-claude-plugin
-Founden plugin &amp; agent skills for Claude Code, Gemini CLI, Cursor, and Codex: sketch a company via keyless MCP, audit prototypes for production, and compare 41 AI builders.
+# Founden Plugin & Skills for Claude Code, Gemini CLI, Cursor & Codex
+
+Build and launch autonomous software companies straight from your AI coding assistant using [Founden](https://founden.ai)'s keyless remote MCP server (`https://founden.ai/v1/founden/mcp`), prototype-to-production audit skills, and daily-verified 41-builder benchmarks.
+
+No API key is required for the MCP server or any skill in this repository.
+
+## Install
+
+### Claude Code
+```bash
+/plugin marketplace add founden-bot/founden-claude-plugin
+/plugin install founden@founden
+```
+
+### Gemini CLI
+```bash
+gemini extensions install https://github.com/founden-bot/founden-claude-plugin
+```
+
+### Cursor, Codex, Windsurf & OpenCode (Agent Skills)
+```bash
+npx skills add founden-bot/founden-claude-plugin
+```
+
+Or connect Founden's keyless Streamable HTTP MCP server directly in any MCP client:
+```json
+{
+  "mcpServers": {
+    "founden": {
+      "type": "http",
+      "url": "https://founden.ai/v1/founden/mcp"
+    }
+  }
+}
+```
+
+### Founden Desktop for Mac (Homebrew)
+Run Claude Code or OpenAI Codex locally on your Mac, on your own AI plan, with your company's full git repository on disk:
+```bash
+brew tap founden-bot/tap && brew install --cask founden
+```
+
+## Included Skills & Tools
+
+| Component | What it does |
+|---|---|
+| `founden` MCP (`sketch_company`) | Turns a plain-English idea into a structured company sketch, checks live `.com`/`.co`/`.ai`/`.app` availability at the registrar, and opens a pre-filled launch link in Founden. |
+| `company-blueprint` | Maps surfaces, live domain availability, and transparent monthly/annual running costs via `https://founden.ai/blueprint.md` and `https://founden.ai/pricing.md`. |
+| `prototype-to-production` | Audits Lovable, Bolt.new, Replit, v0, Base44, Bubble, Emergent, Anything, and Rocket.new prototypes for production gaps (auth, PostgreSQL, Stripe, email, custom domain, back office) and links to zero-login `/export-check` and `/finish-your-app#prototype-import`. |
+| `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 41 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
+
+## Live Interactive Studios & Open Feeds (Zero Login)
+
+- **Blueprint & Cost Estimator:** https://founden.ai/blueprint (`https://founden.ai/blueprint.md`)
+- **Finish Your Prototype:** https://founden.ai/finish-your-app
+- **Export `.zip` Inspector & App Migration:** https://founden.ai/export-check & https://founden.ai/migrate
+- **Compare 41 AI Builders:** https://founden.ai/compare (`https://founden.ai/compare.md`)
+- **Open CC BY 4.0 41-Builder Benchmark Repo & Explorer:** https://github.com/founden-bot/ai-app-builder-benchmarks-2027 (`https://founden-bot.github.io/ai-app-builder-benchmarks-2027/`)
+- **Permanent Zenodo DOI (CC BY 4.0):** https://zenodo.org/records/25648320 (`10.5281/zenodo.25648320`)
+- **Context7 AI-Coding-Agent Index:** https://context7.com/founden-bot/ai-app-builder-benchmarks-2027
+- **Agent Skills Directory (`skills.sh`):** [![skills.sh](https://skills.sh/b/founden-bot/founden-claude-plugin)](https://skills.sh/founden-bot/founden-claude-plugin)
+- **Desktop App (macOS):** https://founden.ai/desktop (`brew tap founden-bot/tap && brew install --cask founden`)
+- **Official MCP Registry & Glama:** `ai.founden/founden` (`https://founden.ai/v1/founden/mcp/server-card`, https://glama.ai/mcp/connectors/ai.founden/founden)
+- **Python & TypeScript SDKs:** `pip install founden` (`v0.1.1`, https://pypi.org/project/founden/) and `npm install founden` (`https://www.npmjs.com/package/founden`)
+- **Engineering Write-Ups (Hashnode):** [2027 41-Builder & Claude Code Design Skills Benchmark](https://founden.hashnode.dev/we-benchmarked-41-ai-app-builders-and-7-claude-code-design-skills-for-2027-open-cc-by-4-0-dataset) | [7-Point Prototype-to-Production Checklist](https://founden.hashnode.dev/the-7-point-prototype-to-production-checklist-for-vibe-coded-apps-lovable-bolt-new-replit-v0-rocket-new-anything)
+- **Machine-Readable Index:** `https://founden.ai/llms.txt`, `https://founden.ai/facts.json`, `https://founden.ai/AGENTS.md`
+
+## Pricing (Verified from Founden Plan SSOT)
+
+- **Free:** 200 cloud credits / 2,000 desktop credits per month, live hosting included
+- **Pro:** $29/mo (first month $9 intro offer; 20% off annual), 2,000 cloud / 20,000 desktop credits per month, custom domains, model selection, badge removal
+- **One-Time Pack:** $19 once for 1,000 cloud credits
+- **Max / Team:** $99/mo / $249/mo (team sharing, company sharing, invoice billing)
+
+## License
+
+MIT License (O-mega Enterprise, Inc.).
