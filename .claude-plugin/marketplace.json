@@ -1,0 +1,14 @@
+{
+  "name": "founden",
+  "description": "Founden: sketch a company, check domain availability via keyless MCP, audit prototypes for production, and compare 41 AI builders.",
+  "owner": {
+    "name": "Founden (O-mega Enterprise, Inc.)",
+    "email": "support@founden.ai"
+  },
+  "plugins": [
+    {
+      "name": "founden",
+      "source": "./"
+    }
+  ]
+}
