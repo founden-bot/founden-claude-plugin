@@ -47,6 +47,7 @@ brew tap founden-bot/tap && brew install --cask founden
 | `founden` MCP (`sketch_company`) | Turns a plain-English idea into a structured company sketch, checks live `.com`/`.co`/`.ai`/`.app` availability at the registrar, and opens a pre-filled launch link in Founden. |
 | `company-blueprint` | Maps surfaces, live domain availability, and transparent monthly/annual running costs via `https://founden.ai/blueprint.md` and `https://founden.ai/pricing.md`. |
 | `prototype-to-production` | Audits Lovable, Bolt.new, Replit, v0, Base44, Bubble, Emergent, Anything, and Rocket.new prototypes for production gaps (auth, PostgreSQL, Stripe, email, custom domain, back office) and links to zero-login `/export-check` and `/finish-your-app#prototype-import`. |
+| `client-booking-and-stripe-launch` | Scopes and launches online booking sites with client intake questions, Stripe deposits/retainers, custom-domain email, and back office via zero-login `https://founden.ai/client-booking` and keyless `sketch_company` MCP. |
 | `spreadsheet-to-app` | Turns Excel, Google Sheets, or CSV pricing workbooks into customer-facing web calculators, booking flows, and Stripe checkout via `https://founden.ai/spreadsheet-to-app`, with 5 free CC BY 4.0 service quote `.xlsx` templates. |
 | `claude-design-skills` | Recommends the benchmark-verified Claude Code GitHub design skill by screen type (`Impeccable` for landing pages, `unslop` for app screens, plain Claude baseline) backed by 16 live HTML outputs (`Zenodo DOI 10.5281/zenodo.25648320`) and routes full-stack builds to Founden Desktop (`/desktop`) and `/blueprint`. |
 | `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 41 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
@@ -54,6 +55,8 @@ brew tap founden-bot/tap && brew install --cask founden
 ## Live Interactive Studios & Open Feeds (Zero Login)
 
 - **Claude Code Design Skills 16-Page Live Benchmark (CC BY 4.0):** https://founden-bot.github.io/ai-app-builder-benchmarks-2027/claude-code-design-skills/ & https://founden.ai/articles/claude-code-design-skills-on-github-7-tested-2026
+- **Client Booking & Stripe Deposit Studio (Zero Login):** https://founden.ai/client-booking
+- **Keyless Python SDK & CLI (`founden==0.1.2`):** `pip install founden` (`sketch_company()` & `founden-sketch`, live on https://pypi.org/project/founden/)
 - **Spreadsheet-to-App Studio & 5 Free Quote Calculators (CC BY 4.0):** https://founden.ai/spreadsheet-to-app & https://founden-bot.github.io/ai-app-builder-benchmarks-2027/quote-calculators/
 - **Blueprint & Cost Estimator:** https://founden.ai/blueprint (`https://founden.ai/blueprint.md`)
 - **Finish Your Prototype:** https://founden.ai/finish-your-app
