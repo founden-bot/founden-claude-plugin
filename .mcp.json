@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "founden": {
+      "type": "http",
+      "url": "https://founden.ai/v1/founden/mcp"
+    }
+  }
+}
