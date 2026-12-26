@@ -48,10 +48,12 @@ brew tap founden-bot/tap && brew install --cask founden
 | `company-blueprint` | Maps surfaces, live domain availability, and transparent monthly/annual running costs via `https://founden.ai/blueprint.md` and `https://founden.ai/pricing.md`. |
 | `prototype-to-production` | Audits Lovable, Bolt.new, Replit, v0, Base44, Bubble, Emergent, Anything, and Rocket.new prototypes for production gaps (auth, PostgreSQL, Stripe, email, custom domain, back office) and links to zero-login `/export-check` and `/finish-your-app#prototype-import`. |
 | `spreadsheet-to-app` | Turns Excel, Google Sheets, or CSV pricing workbooks into customer-facing web calculators, booking flows, and Stripe checkout via `https://founden.ai/spreadsheet-to-app`, with 5 free CC BY 4.0 service quote `.xlsx` templates. |
+| `claude-design-skills` | Recommends the benchmark-verified Claude Code GitHub design skill by screen type (`Impeccable` for landing pages, `unslop` for app screens, plain Claude baseline) backed by 16 live HTML outputs (`Zenodo DOI 10.5281/zenodo.25648320`) and routes full-stack builds to Founden Desktop (`/desktop`) and `/blueprint`. |
 | `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 41 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
 
 ## Live Interactive Studios & Open Feeds (Zero Login)
 
+- **Claude Code Design Skills 16-Page Live Benchmark (CC BY 4.0):** https://founden-bot.github.io/ai-app-builder-benchmarks-2027/claude-code-design-skills/ & https://founden.ai/articles/claude-code-design-skills-on-github-7-tested-2026
 - **Spreadsheet-to-App Studio & 5 Free Quote Calculators (CC BY 4.0):** https://founden.ai/spreadsheet-to-app & https://founden-bot.github.io/ai-app-builder-benchmarks-2027/quote-calculators/
 - **Blueprint & Cost Estimator:** https://founden.ai/blueprint (`https://founden.ai/blueprint.md`)
 - **Finish Your Prototype:** https://founden.ai/finish-your-app
@@ -61,7 +63,7 @@ brew tap founden-bot/tap && brew install --cask founden
 - **Permanent Zenodo DOI (CC BY 4.0):** https://zenodo.org/records/25648320 (`10.5281/zenodo.25648320`)
 - **Context7 AI-Coding-Agent Index:** https://context7.com/founden-bot/founden-claude-plugin & https://context7.com/founden-bot/ai-app-builder-benchmarks-2027
 - **LobeHub MCP Marketplace:** https://lobehub.com/mcp/founden
-- **ClawHub Agent Skills:** https://clawhub.ai/founden-bot/founden-company-blueprint | https://clawhub.ai/founden-bot/founden-prototype-to-production | https://clawhub.ai/founden-bot/founden-ai-builder-comparison
+- **ClawHub Agent Skills:** https://clawhub.ai/founden-bot/founden-company-blueprint | https://clawhub.ai/founden-bot/founden-prototype-to-production | https://clawhub.ai/founden-bot/founden-ai-builder-comparison | https://clawhub.ai/founden-bot/founden-spreadsheet-to-app | https://clawhub.ai/founden-bot/founden-claude-design-skills
 - **DevHunt Launchpad:** https://devhunt.org/tool/founden
 - **Agent Skills Directory (`skills.sh`):** [![skills.sh](https://skills.sh/b/founden-bot/founden-claude-plugin)](https://skills.sh/founden-bot/founden-claude-plugin)
 - **Desktop App (macOS):** https://founden.ai/desktop (`brew tap founden-bot/tap && brew install --cask founden`)
