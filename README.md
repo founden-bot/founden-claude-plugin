@@ -57,7 +57,10 @@ brew tap founden-bot/tap && brew install --cask founden
 - **Compare 41 AI Builders:** https://founden.ai/compare (`https://founden.ai/compare.md`)
 - **Open CC BY 4.0 41-Builder Benchmark Repo & Explorer:** https://github.com/founden-bot/ai-app-builder-benchmarks-2027 (`https://founden-bot.github.io/ai-app-builder-benchmarks-2027/`)
 - **Permanent Zenodo DOI (CC BY 4.0):** https://zenodo.org/records/25648320 (`10.5281/zenodo.25648320`)
-- **Context7 AI-Coding-Agent Index:** https://context7.com/founden-bot/ai-app-builder-benchmarks-2027
+- **Context7 AI-Coding-Agent Index:** https://context7.com/founden-bot/founden-claude-plugin & https://context7.com/founden-bot/ai-app-builder-benchmarks-2027
+- **LobeHub MCP Marketplace:** https://lobehub.com/mcp/founden
+- **ClawHub Agent Skills:** https://clawhub.ai/founden-bot/founden-company-blueprint | https://clawhub.ai/founden-bot/founden-prototype-to-production | https://clawhub.ai/founden-bot/founden-ai-builder-comparison
+- **DevHunt Launchpad:** https://devhunt.org/tool/founden
 - **Agent Skills Directory (`skills.sh`):** [![skills.sh](https://skills.sh/b/founden-bot/founden-claude-plugin)](https://skills.sh/founden-bot/founden-claude-plugin)
 - **Desktop App (macOS):** https://founden.ai/desktop (`brew tap founden-bot/tap && brew install --cask founden`)
 - **Official MCP Registry & Glama:** `ai.founden/founden` (`https://founden.ai/v1/founden/mcp/server-card`, https://glama.ai/mcp/connectors/ai.founden/founden)
