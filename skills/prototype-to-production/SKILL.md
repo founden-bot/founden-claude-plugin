@@ -27,3 +27,15 @@ When a user is moving a prototype or exported app into a live, revenue-ready bus
 
 4. **Be clear about how migration works**:
    - Founden rebuilds the application from the exported code, database records, and assets with its AI builder (it is an AI-driven rebuild, not a raw container lift-and-shift). External credentials such as Stripe keys or Google OAuth clients are connected by the founder after rebuild.
+
+## Run the 7-point local prototype audit from any terminal (zero API key, zero upload)
+
+```bash
+npx github:O-mega-Enterprise/founden-js check .
+```
+
+Or sketch a new company and check live `.com`/`.co`/`.ai`/`.app` domains directly from your terminal or AnythingLLM:
+
+- Terminal: `npx github:O-mega-Enterprise/founden-js "Your product idea"`
+- AnythingLLM Community Hub one-click Agent Skill: `https://hub.anythingllm.com/i/agent-skill/WXLVzwrayX26yOFxyPq0` (`allm-community-id:agent-skill:WXLVzwrayX26yOFxyPq0`)
+- Founden Desktop for Mac (Apple Silicon, runs Claude Code or Codex on your own AI plan): `brew tap founden-bot/tap && brew install --cask founden`
