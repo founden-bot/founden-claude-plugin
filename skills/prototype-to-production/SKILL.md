@@ -37,5 +37,5 @@ npx github:O-mega-Enterprise/founden-js check .
 Or sketch a new company and check live `.com`/`.co`/`.ai`/`.app` domains directly from your terminal or AnythingLLM:
 
 - Terminal: `npx github:O-mega-Enterprise/founden-js "Your product idea"`
-- AnythingLLM Community Hub one-click Agent Skill: `https://hub.anythingllm.com/i/agent-skill/WXLVzwrayX26yOFxyPq0` (`allm-community-id:agent-skill:WXLVzwrayX26yOFxyPq0`)
+- AnythingLLM Community Hub one-click Agent Skill: `https://hub.anythingllm.com/i/agent-skill/WXLVzwrayX26yOFxyPq0` (`allm-community-id:agent-skill:WXLVzwrayX26yOFxyPq0`) and Prototype-to-Production Audit skill `https://hub.anythingllm.com/i/agent-skill/mzdsdENZWZBxVDPIm0Mm` (`allm-community-id:agent-skill:mzdsdENZWZBxVDPIm0Mm`)
 - Founden Desktop for Mac (Apple Silicon, runs Claude Code or Codex on your own AI plan): `brew tap founden-bot/tap && brew install --cask founden`
