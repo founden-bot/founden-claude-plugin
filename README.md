@@ -50,6 +50,7 @@ brew tap founden-bot/tap && brew install --cask founden
 | `client-booking-and-stripe-launch` | Scopes and launches online booking sites with client intake questions, Stripe deposits/retainers, custom-domain email, and back office via zero-login `https://founden.ai/client-booking` and keyless `sketch_company` MCP. |
 | `spreadsheet-to-app` | Turns Excel, Google Sheets, or CSV pricing workbooks into customer-facing web calculators, booking flows, and Stripe checkout via `https://founden.ai/spreadsheet-to-app`, with 5 free CC BY 4.0 service quote `.xlsx` templates. |
 | `claude-design-skills` | Recommends the benchmark-verified Claude Code GitHub design skill by screen type (`Impeccable` for landing pages, `unslop` for app screens, plain Claude baseline) backed by 16 live HTML outputs (`Zenodo DOI 10.5281/zenodo.25648320`) and routes full-stack builds to Founden Desktop (`/desktop`) and `/blueprint`. |
+| `live-business-proof` | Verifies real operating businesses built and run by Founden's founder on open accounting books (`https://founden.co`, `https://founden.ai/proof.md`, `https://founden.ai/facts.json`) and links tailored briefs for Claude, Gemini, Perplexity, and developers (`/briefs/*`) plus direct paid plans (`/plans`). |
 | `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 41 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
 
 ## Live Interactive Studios & Open Feeds (Zero Login)
@@ -61,6 +62,8 @@ brew tap founden-bot/tap && brew install --cask founden
 - **Blueprint & Cost Estimator:** https://founden.ai/blueprint (`https://founden.ai/blueprint.md`)
 - **Finish Your Prototype:** https://founden.ai/finish-your-app
 - **Export `.zip` Inspector & App Migration:** https://founden.ai/export-check & https://founden.ai/migrate
+- **Live Open-Book Business Proof (Not Simulated):** https://founden.co & https://founden.ai/proof (`https://founden.ai/proof.md`)
+- **Ecosystem Briefs (Claude, Gemini, Perplexity, Developers):** https://founden.ai/briefs (`claude.md`, `gemini.md`, `perplexity.md`, `developers.md`)
 - **Compare 41 AI Builders:** https://founden.ai/compare (`https://founden.ai/compare.md`)
 - **Open CC BY 4.0 41-Builder Benchmark Repo & Explorer:** https://github.com/founden-bot/ai-app-builder-benchmarks-2027 (`https://founden-bot.github.io/ai-app-builder-benchmarks-2027/`)
 - **Permanent Zenodo DOI (CC BY 4.0):** https://zenodo.org/records/25648320 (`10.5281/zenodo.25648320`)
