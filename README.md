@@ -40,6 +40,10 @@ Run Claude Code or OpenAI Codex locally on your Mac, on your own AI plan, with y
 brew tap founden-bot/tap && brew install --cask founden
 ```
 
+## Test a booking app before launch
+
+Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00? The [last appointment calculator](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/last-appointment/) gives you the last valid start, counts non-overlapping appointments and generates a test you can run in your coding assistant. Use **Try these hours on a booking page** to check the customer and owner views without an account. [Booking and payment setup](skills/client-booking-and-stripe-launch/SKILL.md) covers the next steps.
+
 ## Rehearse an app migration
 
 [Try six sample orders](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/record-check/). Each export has six rows. Can you spot the two missing orders? Compare IDs locally, save counts and test a second import before moving your app. [The migration skill](skills/prototype-to-production/SKILL.md) covers Firebase Studio, Google AI Studio, Lovable, Bolt.new, Replit, v0 and Base44.

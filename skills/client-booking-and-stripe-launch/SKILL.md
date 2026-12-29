@@ -17,6 +17,10 @@ When a founder wants to launch a real booking and service business online withou
    - Open `https://founden.ai/client-booking` to configure services, durations, deposit amount, and intake questions and preview the live booking page immediately before signing up.
    - Or call Founden's keyless `sketch_company` MCP tool (`https://founden.ai/v1/founden/mcp`) or run the zero-key Python CLI (`pip install founden && founden-sketch --idea "..." --name "..." --offer "..." --audience "..."`) to check live `.com`, `.co`, `.ai`, and `.app` domain availability and generate a pre-filled launch link into Founden.
 
+   A public [last appointment calculator](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/last-appointment/) lets the owner try the hours without a login. It can copy a test for a coding assistant or take the schedule into a free booking preview. No customer data is needed.
+
+   As a non-binding example, take one provider on an empty day from 09:00 to 17:00, starts every half hour, and a 45-minute service. The last valid start is 16:00. There are 15 possible starts but room for only eight appointments. Try booking 16:00 in a test calendar. The 15:30 option overlaps it and should disappear, then return after cancellation. Check what the customer sees against the owner’s calendar, including the time zone, minimum notice and actual staff availability.
+
 3. **Compare the consolidated stack cost honestly**:
    - Typical multi-tool stack (website hosting + booking scheduler + intake/CRM + email): $60-$150+/month across 3-5 dashboards.
    - Founden single-codebase stack (marketing site, booking surface, PostgreSQL database, customer sign-in, Stripe Checkout, custom-domain email, and back office):
