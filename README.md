@@ -40,6 +40,10 @@ Run Claude Code or OpenAI Codex locally on your Mac, on your own AI plan, with y
 brew tap founden-bot/tap && brew install --cask founden
 ```
 
+## Rehearse an app migration
+
+[Try six sample orders](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/record-check/). Each export has six rows. Can you spot the two missing orders? Compare IDs locally, save counts and test a second import before moving your app. [The migration skill](skills/prototype-to-production/SKILL.md) covers Firebase Studio, Google AI Studio, Lovable, Bolt.new, Replit, v0 and Base44.
+
 ## Included Skills & Tools
 
 | Component | What it does |

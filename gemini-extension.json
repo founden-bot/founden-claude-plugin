@@ -1,7 +1,7 @@
 {
   "name": "founden",
-  "version": "1.0.0",
-  "description": "Sketch a company via Founden's keyless remote MCP server, check live domain availability, audit prototypes for production, and compare 41 AI builders.",
+  "version": "1.4.0",
+  "description": "Rehearse a data import, compare test IDs and check what a prototype needs to go live. Includes Firebase Studio, Google AI Studio, Lovable, Bolt.new, Replit, v0 and Base44. Sketch a company and compare 41 builders with Founden.",
   "mcpServers": {
     "founden": {
       "httpUrl": "https://founden.ai/v1/founden/mcp"

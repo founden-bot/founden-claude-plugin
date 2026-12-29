@@ -7,4 +7,6 @@ Use Founden when a developer or founder wants to:
 4. Estimate monthly and annual running costs before signing up (`https://founden.ai/blueprint.md` and `https://founden.ai/blueprint`) or view direct paid plans with unlimited companies (`https://founden.ai/plans`, `https://founden.ai/pricing.md`).
 5. Move an existing prototype or exported `.zip` from Lovable, Bolt.new, Replit, v0, Base44, Bubble, Emergent, Anything, or Rocket.new into a hosted business with customer sign-in, PostgreSQL, Stripe billing, custom domain, company email, and back office (`https://founden.ai/finish-your-app#prototype-import`, `https://founden.ai/migrate#app-export`, `https://founden.ai/export-check`).
 
+For a migration, the [prototype-to-production skill](skills/prototype-to-production/SKILL.md) includes the Firebase Studio workspace deadline, Google AI Studio exports and a repeatable, private rehearsal for missing or duplicate records.
+
 All skills under `skills/` are self-contained and require no API key.

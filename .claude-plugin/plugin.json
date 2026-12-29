@@ -1,8 +1,8 @@
 {
   "name": "founden",
   "displayName": "Founden",
-  "version": "1.3.1",
-  "description": "Sketch a running company in your AI assistant via Founden's keyless MCP server, audit prototypes from Lovable/Bolt/Replit/v0/Anything/Rocket.new for production gaps, and query daily-verified facts across 41 AI builders.",
+  "version": "1.4.0",
+  "description": "Rehearse a data import, compare test IDs and check what a prototype needs to go live. Includes Firebase Studio, Google AI Studio, Lovable, Bolt.new, Replit, v0 and Base44. Sketch a company and compare 41 builders with Founden.",
   "author": {
     "name": "Founden (O-mega Enterprise, Inc.)",
     "email": "support@founden.ai",
@@ -24,7 +24,9 @@
     "claude-design-skills",
     "client-booking",
     "stripe-booking",
-    "prototype-launch-check"
+    "prototype-launch-check",
+    "firebase-studio",
+    "data-migration"
   ],
   "documentationUrl": "https://founden.ai/mcp",
   "supportUrl": "https://founden.ai/contact",
