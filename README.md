@@ -77,6 +77,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 - **Client Booking & Stripe Deposit Studio (Zero Login):** https://founden.ai/client-booking
 - **Keyless Python SDK & CLI (`founden==0.1.2`):** `pip install founden` (`sketch_company()` & `founden-sketch`, live on https://pypi.org/project/founden/)
 - **Spreadsheet-to-App Studio & 5 Free Quote Calculators (CC BY 4.0):** https://founden.ai/spreadsheet-to-app & https://founden-bot.github.io/ai-app-builder-benchmarks-2027/quote-calculators/
+- **AI App Builder Break-Even Calculator ($0/mo 10% revenue share vs monthly plans):** https://founden-bot.github.io/ai-app-builder-benchmarks-2027/revenue-share-calculator/
 - **Blueprint & Cost Estimator:** https://founden.ai/blueprint (`https://founden.ai/blueprint.md`)
 - **Finish Your Prototype:** https://founden.ai/finish-your-app
 - **Export `.zip` Inspector & App Migration:** https://founden.ai/export-check & https://founden.ai/migrate
@@ -98,7 +99,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 
 ## Take a local project online
 
-The standalone skill and sample site work without a Founden account. Using Claude Code requires your own Claude access. To take a project online with Founden, [check your ZIP in the browser](https://founden.ai/export-check?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-readme#check). Remove private files and keys first. The check is free. Building and publishing a new project is a separate paid step. See [current plans and one-time options](https://founden.ai/plans?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-plans) for prices and included credits.
+The standalone skill and sample site work without a Founden account. Using Claude Code requires your own Claude access. To take a project online with Founden, [check your ZIP in the browser](https://founden.ai/export-check?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-readme#check). Remove private files and keys first. The check is free. To build and publish on Founden, you can start with **Pay when you earn ($0/mo, 10% of what your companies receive, 200 starter cloud credits for new accounts, $0 when nothing comes in)**, start Pro at $9 for your first month ($29/mo after), or buy a $19 one-time credit pack. Compare 12-month costs in the [Break-Even Calculator](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/revenue-share-calculator/) or see [all Founden plans](https://founden.ai/plans?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-plans).
 
 ## License
 
