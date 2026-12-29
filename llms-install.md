@@ -2,6 +2,8 @@
 
 This file tells Cline, Roo Code, Claude Code, Cursor, Windsurf, Codex, and Gemini CLI how to connect Founden with zero API key.
 
+For a local website project, the standalone file is [skills/build-website/SKILL.md](skills/build-website/SKILL.md). Put it at `.claude/skills/build-website/SKILL.md` in the project to run `/build-website` in Claude Code. The plugin below provides `/founden:build-website`. A standalone project needs no MCP connection.
+
 ## Option 1: Keyless Remote MCP Server (Recommended, No API Key)
 
 Add the following Streamable HTTP MCP server configuration to the user's MCP settings file:

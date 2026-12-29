@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "Founden Plugin & Skills for Claude Code, Gemini CLI, Cursor & Codex",
-  "description": "Keyless remote MCP server (https://founden.ai/v1/founden/mcp), company blueprint skill, prototype-to-production audit skill, and daily-verified 41-builder comparison skill for AI coding agents.",
+  "description": "A local website builder skill with a working example, prototype launch checks, a keyless company sketch MCP server and a comparison of 41 AI builders.",
   "folders": [
     "skills"
   ],

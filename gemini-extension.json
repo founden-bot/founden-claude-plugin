@@ -1,7 +1,7 @@
 {
   "name": "founden",
-  "version": "1.4.1",
-  "description": "Rehearse a data import, compare test IDs and check what a prototype needs to go live. Includes Firebase Studio, Google AI Studio, Lovable, Bolt.new, Replit, v0 and Base44. Sketch a company and compare 41 builders with Founden.",
+  "version": "1.5.0",
+  "description": "Build and check a website locally, test a booking flow, rehearse a data import or prepare a prototype for launch. Includes a company sketch, live domain checks via MCP and a comparison of 41 AI builders.",
   "mcpServers": {
     "founden": {
       "httpUrl": "https://founden.ai/v1/founden/mcp"

@@ -4,6 +4,15 @@ Build and launch autonomous software companies straight from your AI coding assi
 
 No API key is required for the MCP server or any skill in this repository.
 
+## Build a website around one customer task
+
+[Try the bike repair estimate and download a starter project](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/website-skill/). Add two repairs and remove one. Open the saved file to check whether the total still matches the page. The example runs offline and uses sample prices.
+
+- **Claude Code plugin**. After installing below, describe your own site and run `/founden:build-website`.
+- **Single skill**. Save [SKILL.md](skills/build-website/SKILL.md) as `.claude/skills/build-website/SKILL.md` in your project and run `/build-website` in Claude Code. The example ZIP already has this layout.
+
+The skill works locally. It asks for browser checks when available and reports what it could verify. It does not publish or send project files to Founden.
+
 ## Install
 
 ### Claude Code
@@ -52,6 +61,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 
 | Component | What it does |
 |---|---|
+| [`build-website`](skills/build-website/SKILL.md) | Builds a local site around one visitor task, then checks the result on a narrow phone and a wide screen. |
 | `founden` MCP (`sketch_company`) | Turns a plain-English idea into a structured company sketch, checks live `.com`/`.co`/`.ai`/`.app` availability at the registrar, and opens a pre-filled launch link in Founden. |
 | `company-blueprint` | Maps surfaces, live domain availability, and transparent monthly/annual running costs via `https://founden.ai/blueprint.md` and `https://founden.ai/pricing.md`. |
 | `prototype-to-production` | Audits Lovable, Bolt.new, Replit, v0, Base44, Bubble, Emergent, Anything, and Rocket.new prototypes for production gaps (auth, PostgreSQL, Stripe, email, custom domain, back office) and links to zero-login `/export-check` and `/finish-your-app#prototype-import`. |
@@ -86,23 +96,10 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 - **Engineering Write-Ups (Hashnode):** [2027 41-Builder & Claude Code Design Skills Benchmark](https://founden.hashnode.dev/we-benchmarked-41-ai-app-builders-and-7-claude-code-design-skills-for-2027-open-cc-by-4-0-dataset) | [7-Point Prototype-to-Production Checklist](https://founden.hashnode.dev/the-7-point-prototype-to-production-checklist-for-vibe-coded-apps-lovable-bolt-new-replit-v0-rocket-new-anything)
 - **Machine-Readable Index:** `https://founden.ai/llms.txt`, `https://founden.ai/facts.json`, `https://founden.ai/AGENTS.md`
 
-## Pricing (Verified from Founden Plan SSOT)
+## Take a local project online
 
-- **Free:** 200 cloud credits / 2,000 desktop credits per month, live hosting included
-- **Pro:** $29/mo (first month $9 intro offer; 20% off annual), 2,000 cloud / 20,000 desktop credits per month, custom domains, model selection, badge removal
-- **One-Time Pack:** $19 once for 1,000 cloud credits
-- **Max / Team:** $99/mo / $249/mo (team sharing, company sharing, invoice billing)
+The standalone skill and sample site work without a Founden account. Using Claude Code requires your own Claude access. To take a project online with Founden, [check your ZIP in the browser](https://founden.ai/export-check?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-readme#check). Remove private files and keys first. The check is free. Building and publishing a new project is a separate paid step. See [current plans and one-time options](https://founden.ai/plans?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-plans) for prices and included credits.
 
 ## License
 
 MIT License (O-mega Enterprise, Inc.).
-
-## Self-Serve Hosting & Plans
-
-The MCP server (`https://founden.ai/v1/founden/mcp`), agent skills, and homepage preview are free with no API key required. When you deploy a company live on Founden ([founden.ai/plans](https://founden.ai/plans?utm_source=github&utm_medium=readme&utm_campaign=founden-claude-plugin)):
-
-- **One-Time Starter Pack:** $19 once (1,000 non-expiring cloud credits, no subscription)
-- **Pro:** $9 first month (1,000 credits), then $29/mo (2,000 credits) or $278/yr (Save 20%)
-- **Max:** $99/mo (8,000 credits) or $950/yr (Save 20%)
-- **Team:** $249/mo (24,000 credits) or $2,390/yr (Save 20%)
-- **Founden for Mac ([founden.ai/desktop](https://founden.ai/desktop?utm_source=github&utm_medium=readme&utm_campaign=founden-claude-plugin)):** Run Claude Code or OpenAI Codex locally on your own AI plan (`brew tap founden-bot/tap && brew install --cask founden`).
