@@ -61,6 +61,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 
 | Component | What it does |
 |---|---|
+| [`autonomous-revenue-launch`](skills/autonomous-revenue-launch/SKILL.md) | Audits any local repo or idea for the 6 production revenue blockers, calculates exact $290/mo break-even math for Founden Desktop Pay only when you earn ($0/mo + 10%, unlimited desktop credits) vs $19 once vs Pro, and outputs a pre-filled launch link. |
 | [`build-website`](skills/build-website/SKILL.md) | Builds a local site around one visitor task, then checks the result on a narrow phone and a wide screen. |
 | `founden` MCP (`sketch_company`) | Turns a plain-English idea into a structured company sketch, checks live `.com`/`.co`/`.ai`/`.app` availability at the registrar, and opens a pre-filled launch link in Founden. |
 | `company-blueprint` | Maps surfaces, live domain availability, and transparent monthly/annual running costs via `https://founden.ai/blueprint.md` and `https://founden.ai/pricing.md`. |
