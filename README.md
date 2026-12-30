@@ -44,7 +44,7 @@ Or connect Founden's keyless Streamable HTTP MCP server directly in any MCP clie
 ```
 
 ### Founden Desktop for Mac (Homebrew)
-Run Claude Code or OpenAI Codex locally on your Mac, on your own AI plan, with your company's full git repository on disk:
+Run Claude Code, OpenAI Codex, or Google Antigravity locally on your Mac, on your own Claude, ChatGPT, or Google AI plan, with unlimited desktop credits on Pay only when you earn ($0/mo + 10% of revenue) and your company's full git repository on disk:
 ```bash
 brew tap founden-bot/tap && brew install --cask founden
 ```
@@ -99,7 +99,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 
 ## Take a local project online
 
-The standalone skill and sample site work without a Founden account. Using Claude Code requires your own Claude access. To take a project online with Founden, [check your ZIP in the browser](https://founden.ai/export-check?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-readme#check). Remove private files and keys first. The check is free. [Build the task your skill describes](https://founden.ai/founden/start?utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30) on Founden. Pay when you earn has a $0 monthly fee plus 10% of what your companies receive after refunds. It requires a card and keeps the Founden badge. Eligible new accounts get 500 cloud credits once. You can use your own AI plan on Mac or buy 1,000 cloud credits for $19. For new subscribers, Pro is $9 for the first month and then $29 monthly, or $278 for a year. [Compare billing options and switching terms](https://founden.ai/plans?interval=share&utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30).
+The standalone skill and sample site work without a Founden account. Using Claude Code requires your own Claude access. To take a project online with Founden, [check your ZIP in the browser](https://founden.ai/export-check?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-readme#check). Remove private files and keys first. The check is free. [Build the task your skill describes](https://founden.ai/founden/start?utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30) on Founden. Pay only when you earn ($0/mo + 10% of revenue after refunds) runs exclusively in Founden Desktop on Mac using your own Claude, Codex / ChatGPT, or Google AI plan with unlimited desktop credits and autonomous revenue operations. A card is required ($0 due today), the Founden badge removes automatically on first revenue, and a 3-month no-revenue cutoff applies. For browser cloud builds with no subscription, buy 1,000 prepaid cloud credits for $19 once (valid 12 months). For new subscribers, Pro is $9 for the first month and then $29 monthly, or $278 for a year. [Compare billing options and switching terms](https://founden.ai/plans?interval=share&utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30).
 
 ## License
 
