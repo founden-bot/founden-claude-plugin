@@ -1,6 +1,6 @@
 # Founden Plugin & Skills for Claude Code, Gemini CLI, Cursor & Codex
 
-Build and launch autonomous software companies straight from your AI coding assistant using [Founden](https://founden.ai)'s keyless remote MCP server (`https://founden.ai/v1/founden/mcp`), prototype-to-production audit skills, and daily-verified 41-builder benchmarks.
+Build and launch autonomous software companies straight from your AI coding assistant using [Founden](https://founden.ai)'s keyless remote MCP server (`https://founden.ai/v1/founden/mcp`), prototype-to-production audit skills, and daily-verified 43-builder benchmarks (including Cline & Google Antigravity).
 
 No API key is required for the MCP server or any skill in this repository.
 
@@ -70,7 +70,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 | `spreadsheet-to-app` | Turns Excel, Google Sheets, or CSV pricing workbooks into customer-facing web calculators, booking flows, and Stripe checkout via `https://founden.ai/spreadsheet-to-app`, with 5 free CC BY 4.0 service quote `.xlsx` templates. |
 | `claude-design-skills` | Recommends the benchmark-verified Claude Code GitHub design skill by screen type (`Impeccable` for landing pages, `unslop` for app screens, plain Claude baseline) backed by 16 live HTML outputs (`Zenodo DOI 10.5281/zenodo.25648320`) and routes full-stack builds to Founden Desktop (`/desktop`) and `/blueprint`. |
 | `live-business-proof` | Verifies real operating businesses built and run by Founden's founder on open accounting books (`https://founden.co`, `https://founden.ai/proof.md`, `https://founden.ai/facts.json`) and links tailored briefs for Claude, Gemini, Perplexity, and developers (`/briefs/*`) plus direct paid plans (`/plans`). |
-| `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 41 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
+| `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 43 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
 
 ## Live Interactive Studios & Open Feeds (Zero Login)
 
@@ -84,8 +84,8 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 - **Export `.zip` Inspector & App Migration:** https://founden.ai/export-check & https://founden.ai/migrate
 - **Live Open-Book Business Proof (Not Simulated):** https://founden.co & https://founden.ai/proof (`https://founden.ai/proof.md`)
 - **Ecosystem Briefs (Claude, Gemini, Perplexity, Developers):** https://founden.ai/briefs (`claude.md`, `gemini.md`, `perplexity.md`, `developers.md`)
-- **Compare 41 AI Builders:** https://founden.ai/compare (`https://founden.ai/compare.md`)
-- **Open CC BY 4.0 41-Builder Benchmark Repo & Explorer:** https://github.com/founden-bot/ai-app-builder-benchmarks-2027 (`https://founden-bot.github.io/ai-app-builder-benchmarks-2027/`)
+- **Compare 43 AI Builders:** https://founden.ai/compare (`https://founden.ai/compare.md`) | [Cline Jan 15 Sunset Migration](https://founden.ai/compare/cline-vs-founden) | [Google Antigravity vs Founden](https://founden.ai/compare/antigravity-vs-founden) | [One-Time $19 Cloud Starter Pack](https://founden.ai/plans?interval=once)
+- **Open CC BY 4.0 43-Builder Benchmark Repo & Explorer:** https://github.com/founden-bot/ai-app-builder-benchmarks-2027 (`https://founden-bot.github.io/ai-app-builder-benchmarks-2027/`)
 - **Permanent Zenodo DOI (CC BY 4.0):** https://zenodo.org/records/25648320 (`10.5281/zenodo.25648320`)
 - **Context7 AI-Coding-Agent Index:** https://context7.com/founden-bot/founden-claude-plugin & https://context7.com/founden-bot/ai-app-builder-benchmarks-2027
 - **LobeHub MCP Marketplace:** https://lobehub.com/mcp/founden
@@ -100,7 +100,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 
 ## Take a local project online
 
-The standalone skill and sample site work without a Founden account. Using Claude Code requires your own Claude access. To take a project online with Founden, [check your ZIP in the browser](https://founden.ai/export-check?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-readme#check). Remove private files and keys first. The check is free. [Build the task your skill describes](https://founden.ai/founden/start?utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30) on Founden. Pay only when you earn ($0/mo + 10% of revenue after refunds) runs exclusively in Founden Desktop on Mac using your own Claude, Codex / ChatGPT, or Google AI plan with unlimited desktop credits and autonomous revenue operations. A card is required ($0 due today), the Founden badge removes automatically on first revenue, and a 3-month no-revenue cutoff applies. For browser cloud builds with no subscription, buy 1,000 prepaid cloud credits for $19 once (valid 12 months). For new subscribers, Pro is $9 for the first month and then $29 monthly, or $278 for a year. [Compare billing options and switching terms](https://founden.ai/plans?interval=share&utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30).
+The standalone skill and sample site work without a Founden account. Using Claude Code requires your own Claude access. To take a project online with Founden, [check your ZIP in the browser](https://founden.ai/export-check?utm_source=github&utm_medium=developer-tool&utm_campaign=website-builder-skill&utm_content=plugin-readme#check). Remove private files and keys first. The check is free. [Build the task your skill describes](https://founden.ai/founden/start?utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30) on Founden. Pay only when you earn ($0/mo + 10% of revenue after refunds) runs exclusively in Founden Desktop on Mac using your own Claude, Codex / ChatGPT, or Google AI plan with unlimited desktop credits and autonomous revenue operations. A card is required ($0 due today), the Founden badge removes automatically on first revenue, and a 3-month no-revenue cutoff applies. For browser cloud builds with no subscription, buy [1,000 prepaid cloud credits for $19 once](https://founden.ai/plans?interval=once&utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30) (valid 12 months, no subscription). For new subscribers, Pro is $9 for the first month and then $29 monthly, or $278 for a year. [Compare billing options and switching terms](https://founden.ai/plans?interval=share&utm_source=github&utm_medium=claude-plugin&utm_campaign=firstcustomer30).
 
 ## License
 
