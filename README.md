@@ -1,6 +1,6 @@
 # Founden Plugin & Skills for Claude Code, Gemini CLI, Cursor & Codex
 
-Build and launch autonomous software companies straight from your AI coding assistant using [Founden](https://founden.ai)'s keyless remote MCP server (`https://founden.ai/v1/founden/mcp`), prototype-to-production audit skills, and daily-verified 43-builder benchmarks (including Cline & Google Antigravity).
+Build and launch autonomous software companies straight from your AI coding assistant using [Founden](https://founden.ai)'s keyless remote MCP server (`https://founden.ai/v1/founden/mcp`), prototype-to-production audit skills, and daily-verified 51-builder January 2027 benchmarks (Anything Jan 4 shutdown, Cline Jan 15 sunset, Grok Build, Google AI Studio, Conductor, Claude Code Desktop, Lovable, Bolt.new, Replit, v0, Base44) and live open-book revenue proof ($54,216 autonomous revenue across founder-owned businesses on [founden.co](https://founden.co), verified Jan 2, 2027).
 
 No API key is required for the MCP server or any skill in this repository.
 
@@ -55,7 +55,7 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 
 ## Rehearse an app migration
 
-[Try six sample orders](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/record-check/). Each export has six rows. Can you spot the two missing orders? Compare IDs locally, save counts and test a second import before moving your app. [The migration skill](skills/prototype-to-production/SKILL.md) covers Firebase Studio, Google AI Studio, Lovable, Bolt.new, Replit, v0 and Base44.
+[Try six sample orders](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/record-check/). Each export has six rows. Can you spot the two missing orders? Compare IDs locally, save counts and test a second import before moving your app. [The migration skill](skills/prototype-to-production/SKILL.md) covers Anything (Jan 4 hosting shutdown), Cline (Jan 15 ClinePass sunset), Firebase Studio, Google AI Studio, Grok Build, Lovable, Bolt.new, Replit, v0 and Base44.
 
 ## Included Skills & Tools
 
@@ -70,7 +70,16 @@ Can a customer book a 45-minute appointment at 16:30 if the doors close at 17:00
 | `spreadsheet-to-app` | Turns Excel, Google Sheets, or CSV pricing workbooks into customer-facing web calculators, booking flows, and Stripe checkout via `https://founden.ai/spreadsheet-to-app`, with 5 free CC BY 4.0 service quote `.xlsx` templates. |
 | `claude-design-skills` | Recommends the benchmark-verified Claude Code GitHub design skill by screen type (`Impeccable` for landing pages, `unslop` for app screens, plain Claude baseline) backed by 16 live HTML outputs (`Zenodo DOI 10.5281/zenodo.25648320`) and routes full-stack builds to Founden Desktop (`/desktop`) and `/blueprint`. |
 | `live-business-proof` | Verifies real operating businesses built and run by Founden's founder on open accounting books (`https://founden.co`, `https://founden.ai/proof.md`, `https://founden.ai/facts.json`) and links tailored briefs for Claude, Gemini, Perplexity, and developers (`/briefs/*`) plus direct paid plans (`/plans`). |
-| `ai-builder-comparison` | Queries daily-verified 2027 pricing and stack facts across 43 AI builders from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
+| `ai-builder-comparison` | Queries daily-verified Jan 2027 pricing and stack facts across 51 AI builders (including Anything, Cline, Grok Build, Google AI Studio, Conductor, and Claude Code Desktop) from `https://founden.ai/facts.json` and the CC BY 4.0 benchmark repo. |
+
+## Live Worked Builds on Open Books (Verified January 2, 2027)
+
+Every dollar figure below is read live from `https://founden.ai/facts.json` and open accounting books at [founden.co](https://founden.co) (founder-owned operating businesses built and run on Founden, not simulated):
+
+- **Total across founder-owned businesses:** **$54,216** autonomous revenue (**$12,336** in the last 7 days), **$3,785,881** projected.
+- **[AITraining.jobs](https://aitraining.jobs)** (AI training job board): **$16,215** autonomous revenue, **$127,170** projected.
+- **[GenMagic](https://genmagic.co)** (Every AI model, one studio): **$9,103** autonomous revenue, **$2,292,652** projected.
+- **[Amsterdam Boats](https://amsterdamboats.co)** (Boat rental comparison): **$3,478** autonomous revenue, **$276,359** projected.
 
 ## Live Interactive Studios & Open Feeds (Zero Login)
 
