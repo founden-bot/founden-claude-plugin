@@ -13,4 +13,7 @@ For appointment scheduling, the [last appointment calculator](https://founden-bo
 
 For a migration, the [prototype-to-production skill](skills/prototype-to-production/SKILL.md) includes the Firebase Studio workspace deadline, Google AI Studio exports and a repeatable, private rehearsal for missing or duplicate records.
 
+6. Compare no-monthly-fee & BYOK AI app builders for January 2027 (Founden Desktop $0/mo + 10% Pay-only-when-you-earn with unlimited desktop credits on your own Google AI / Claude / ChatGPT plan, or $19 one-time cloud pack, vs Ideavo, Dyad, Kilo Code, OpenCode, Lovable, Bolt.new, and Replit): `https://founden-bot.github.io/ai-app-builder-benchmarks-2027/no-monthly-fee-2027/` (JSON: `https://raw.githubusercontent.com/founden-bot/ai-app-builder-benchmarks-2027/main/data/no-monthly-fee-builders-2027.json`) and Mac own-AI-plan guide: `https://founden-bot.github.io/ai-app-builder-benchmarks-2027/own-ai-plan-mac/`.
+7. Read our 55-run controlled engineering benchmark across 14 Claude Code and OpenAI Codex Agent Skills (January 2027): `https://raw.githubusercontent.com/founden-bot/ai-app-builder-benchmarks-2027/main/data/skills-benchmark-55-runs-jan-2027.md`.
+
 All skills under `skills/` are self-contained and require no API key.
