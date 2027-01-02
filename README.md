@@ -1,6 +1,6 @@
 # Founden Plugin & Skills for Claude Code, Gemini CLI, Cursor & Codex
 
-Build and launch autonomous software companies straight from your AI coding assistant using [Founden](https://founden.ai)'s keyless remote MCP server (`https://founden.ai/v1/founden/mcp`), prototype-to-production audit skills, and daily-verified 51-builder January 2027 benchmarks (Anything Jan 4 shutdown, Cline Jan 15 sunset, Grok Build, Google AI Studio, Conductor, Claude Code Desktop, Lovable, Bolt.new, Replit, v0, Base44) and live open-book revenue proof ($54,216 autonomous revenue across founder-owned businesses on [founden.co](https://founden.co), verified Jan 2, 2027).
+Build and launch autonomous software companies straight from your AI coding assistant using [Founden](https://founden.ai)'s keyless remote MCP server (`https://founden.ai/v1/founden/mcp`), prototype-to-production audit skills, and daily-verified 51-builder January 2027 benchmarks (Anything Jan 4 shutdown, Cline Jan 15 sunset, Grok Build, Google AI Studio, Conductor, Claude Code Desktop, Lovable, Bolt.new, Replit, v0, Base44) and live open-book revenue proof ($54,665 autonomous revenue across founder-owned businesses on [founden.co](https://founden.co), verified Jan 2, 2027).
 
 No API key is required for the MCP server or any skill in this repository.
 
@@ -114,3 +114,8 @@ The standalone skill and sample site work without a Founden account. Using Claud
 ## License
 
 MIT License (O-mega Enterprise, Inc.).
+
+## January 2027 Controlled Benchmarks
+
+- **[55-Run Claude Code & OpenAI Codex Skills Benchmark (Jan 2027)](https://github.com/founden-bot/ai-app-builder-benchmarks-2027/blob/main/data/skills-benchmark-55-runs-jan-2027.md):** 23 controlled runs across 7 Claude Code testing/debugging/review skills + 32 runs across 7 Codex skill and plugin packs.
+- **[No-Monthly-Fee & BYOK AI App Builders (Jan 2, 2027)](https://github.com/founden-bot/ai-app-builder-benchmarks-2027/blob/main/data/no-monthly-fee-builders-2027.md)** ([Interactive Calculator](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/no-monthly-fee-2027/)): Founden ($0/mo + 10% Pay-only-when-you-earn on Mac Desktop, $19 pack, $9/$29 Pro) vs Ideavo, Dyad, Kilo Code, OpenCode, Lovable, Bolt.new, and Replit.
