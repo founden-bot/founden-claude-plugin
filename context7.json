@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "projectTitle": "Founden Plugin & Skills for Claude Code, Gemini CLI, Cursor & Codex",
-  "description": "A local website builder skill with a working example, prototype launch checks, a keyless company sketch MCP server and a comparison of 41 AI builders.",
+  "projectTitle": "Founden Plugin & Skills for Claude Code, Gemini CLI, Grok Build (formerly Cursor) & Codex",
+  "description": "A local website builder skill with a working example, prototype launch checks, a keyless company sketch MCP server and a comparison of 51 AI builders.",
   "folders": [
     "skills"
   ],
